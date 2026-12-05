@@ -41,7 +41,7 @@ Savor is a full-stack restaurant management application built with React, Node.j
 - JSON Web Tokens (JWT)
 - bcryptjs
 - 
-Youtube video link -https://www.youtube.com/watch?v=DZ-eurVbVU0
+Youtube video link -[https://www.youtube.com/watch?v=DZ-eurVbVU0](https://youtu.be/vENJwsM44Vc)
 
 ## Project Structure
 
